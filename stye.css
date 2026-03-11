@@ -1,0 +1,36 @@
+body{
+    font-family: Arial;
+    background: #f2f2f2;
+}
+#container{
+    width: 600px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10 px rgba(0, 0 ,0 ,0.2);
+}
+input{
+    width: 100%;
+    padding: 5px;
+    margin: 5px 0;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: 2px solid black;
+}
+.User-container{
+    width: 600px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10 px rgba(0, 0 ,0 ,0.2);
+
+}
+table{
+    width: 100%;
+}
